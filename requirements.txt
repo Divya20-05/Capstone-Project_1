@@ -1,0 +1,11 @@
+streamlit==1.51.0
+torch
+transformers
+numpy
+pandas
+scikit-learn
+xgboost
+praw
+beautifulsoup4
+requests
+psutil
